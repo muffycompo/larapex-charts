@@ -17,11 +17,11 @@
     ],
     "require": {
         "php": "^8.2",
-        "illuminate/support": "^11.44|^v12.7",
+        "illuminate/support": "^11.44|^v12.7|^v13.0",
         "ext-json": "*"
     },
     "require-dev": {
-        "orchestra/testbench": "^10.2",
+        "orchestra/testbench": "^10.2|^v11",
         "phpunit/phpunit": "^11.5",
         "nunomaduro/collision": "^8.7",
         "laravel/pint": "^1.21",
